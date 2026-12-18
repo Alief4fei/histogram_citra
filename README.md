@@ -1,6 +1,6 @@
 # Program Pengolahan Citra: Perataan & Spesifikasi Histogram
 
-Program Python dinamis untuk melakukan **Perataan Histogram (*Histogram Equalization*)** dan **Spesifikasi Histogram (*Histogram Specification / Matching*)** berdasarkan input data frekuensi piksel ($n_k$) maupun probabilitas target ($P_z(z_k)$).
+Program Python dinamis untuk melakukan **Perataan Histogram (*Histogram Equalization*)** dan **Spesifikasi Histogram (*Histogram Specification / Matching*)** berdasarkan input data frekuensi piksel ($n_k$) maupun probabilitas target ($`P_z(z_k)`$).
 
 ## Fitur Utama
 
