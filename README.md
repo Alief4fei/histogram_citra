@@ -7,14 +7,14 @@ Program Python dinamis untuk melakukan **Perataan Histogram (*Histogram Equaliza
 1. **Input Dinamis Bit Depth ($p$)**
    * Mendukung nilai $p$ dari $1$ hingga $12$, dengan jumlah derajat keabuan otomatis $L = 2^p$ dan rentang indeks $k = 0, 1, \dots, 2^p - 1$.
 2. **Bagian (a) — Perataan Histogram (1 Citra)**
-   * Menampilkan histogram citra semula sebelum perataan ($'P_r(r_k)'$).
+   * Menampilkan histogram citra semula sebelum perataan ($`P_r(r_k)`$).
    * Menampilkan proses perhitungan $s_k = T(r_k)$ beserta pembulatan ke $r_k$ terdekat.
-   * Menampilkan ringkasan notasi ulang ($s_0, s_1, \dots$) dan histogram hasil perataan ($'P_s(s_k)'$).
+   * Menampilkan ringkasan notasi ulang ($s_0, s_1, \dots$) dan histogram hasil perataan ($`P_s(s_k)`$).
 3. **Bagian (b) — Spesifikasi Histogram (2 Citra)**
    * Mendukung **2 format input** untuk Citra ke-2 (target/diinginkan):
      * Jumlah piksel ($n_k$)
-     * Probabilitas langsung ($'P_z(z_k)'$)
-   * Menampilkan histogram citra ke-1 semula, histogram citra ke-2 target, proses perataan keduanya ($'s_k'$ dan $'v_k = G(z_k)'$), tabel pemetaan invers ($'z = G^{-1}(s)'$), serta histogram hasil spesifikasi.
+     * Probabilitas langsung ($`P_z(z_k)`$)
+   * Menampilkan histogram citra ke-1 semula, histogram citra ke-2 target, proses perataan keduanya ($`s_k`$ dan $`v_k = G(z_k)`$), tabel pemetaan invers ($`z = G^{-1}(s)`$), serta histogram hasil spesifikasi.
 4. **Navigasi Back & Cancel di Setiap Langkah**
    * Di hampir semua input, pengguna bisa mengetik:
      * `b` / `back` / `kembali` — kembali ke langkah sebelumnya (termasuk mundur 1 indeks saat input satu per satu).
@@ -79,7 +79,7 @@ python histogram_citra.py
 790 1023 850 656 329 245 122 81
 ```
 
-4. Saat diminta format input Citra ke-2, pilih `2` (Probabilitas $'P_z(z_k)'$).
+4. Saat diminta format input Citra ke-2, pilih `2` (Probabilitas $`P_z(z_k)`$).
 5. Pilih metode `2` (input sekaligus) lalu masukkan:
 
 ```text
@@ -90,7 +90,7 @@ python histogram_citra.py
 
 6. Program akan menampilkan:
    * Histogram citra ke-1 (**b.i**) dan histogram citra ke-2 (**b.ii**).
-   * Langkah perataan citra ke-1 ($s_k$), perataan target ($'v_k = G(z_k)'$), tabel invers ($'z = G^{-1}(s)'$), dan pemetaan langsung $r_k \to s_k \to z_j$.
+   * Langkah perataan citra ke-1 ($s_k$), perataan target ($`v_k = G(z_k)`$), tabel invers ($`z = G^{-1}(s)`$), dan pemetaan langsung $r_k \to s_k \to z_j$.
    * Histogram hasil spesifikasi (**b.iii**) dan grafik perbandingan 4 panel.
 
 ### 3. Contoh Menggunakan Fitur Back (`b`) & Cancel (`c`)
